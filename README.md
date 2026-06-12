@@ -76,7 +76,7 @@ npm run dev
 - [Haikal](https://github.com/haikalananta25)
 - [Raka](https://github.com/rakaiky)
 - [Fahriza](https://github.com/fahrizaputra16)
-
+- [Safril](https://github.com/fril08)
 ---
 
 ## 📸 Pratinjau
